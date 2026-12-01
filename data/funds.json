@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-01",
   "source": "Fund catalog with Yahoo historical performance and issuer-reported yields; each metric has its own as-of date",
   "funds": [
     {
@@ -275,27 +275,27 @@
       "type": "treasury_etf",
       "returns": {
         "1Y": 3.72,
-        "3Y": 4.45,
-        "5Y": 3.9
+        "3Y": 4.44,
+        "5Y": 3.92
       },
       "yield": null,
-      "asof": "2026-11-23",
+      "asof": "2026-11-30",
       "source": "Mixed historical sources; see return_details by period",
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-23"
+          "asof": "2026-11-30"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-23"
+          "asof": "2026-11-30"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-23"
+          "asof": "2026-11-30"
         }
       }
     },
@@ -304,28 +304,28 @@
       "name": "Fidelity Short-Term Treasury Bond Index Fund",
       "type": "bond_mutual_fund",
       "returns": {
-        "1Y": 1.28,
+        "1Y": 0.84,
         "3Y": 3.99,
-        "5Y": 1.59
+        "5Y": 1.55
       },
       "yield": null,
-      "asof": "2026-11-20",
+      "asof": "2026-11-27",
       "source": "Mixed historical sources; see return_details by period",
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-20"
+          "asof": "2026-11-27"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-20"
+          "asof": "2026-11-27"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-20"
+          "asof": "2026-11-27"
         }
       }
     },
@@ -533,5 +533,5 @@
   ],
   "yahoo_checked": "2026-11-24",
   "yahoo_performance_checked": "2026-11-24",
-  "refresh_cursor": 4
+  "refresh_cursor": 7
 }
