@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "source": "Fund catalog with Yahoo historical performance and issuer-reported yields; each metric has its own as-of date",
   "funds": [
     {
@@ -274,28 +274,28 @@
       "name": "iShares 0-3 Month Treasury Bond ETF",
       "type": "treasury_etf",
       "returns": {
-        "1Y": 3.72,
+        "1Y": 3.71,
         "3Y": 4.44,
-        "5Y": 3.92
+        "5Y": 3.94
       },
       "yield": null,
-      "asof": "2026-11-30",
+      "asof": "2026-12-08",
       "source": "Mixed historical sources; see return_details by period",
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-30"
+          "asof": "2026-12-08"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-30"
+          "asof": "2026-12-08"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-30"
+          "asof": "2026-12-08"
         }
       }
     },
@@ -533,5 +533,5 @@
   ],
   "yahoo_checked": "2026-12-02",
   "yahoo_performance_checked": "2026-12-02",
-  "refresh_cursor": 3
+  "refresh_cursor": 6
 }
