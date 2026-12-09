@@ -46,38 +46,38 @@
       "name": "Fidelity ZERO Total Market Index Fund",
       "type": "index_mutual_fund",
       "returns": {
-        "1Y": 12.09,
-        "3Y": 23.25,
-        "5Y": 11.17,
-        "YTD": 7.95
+        "1Y": 8.64,
+        "3Y": 18.46,
+        "5Y": 10.85,
+        "YTD": 8.21
       },
       "yield": null,
-      "asof": "2026-11-27",
+      "asof": "2026-12-04",
       "source": "Yahoo Finance fund performance; see return_details per period",
       "return_details": {
         "1Y": {
           "source": "Yahoo Finance fundPerformance.loadAdjustedReturns.oneYear",
           "method": "reported_yahoo_fund_performance",
           "asof": null,
-          "retrieved": "2026-12-02"
+          "retrieved": "2026-12-09"
         },
         "3Y": {
           "source": "Yahoo Finance fundPerformance.loadAdjustedReturns.threeYear",
           "method": "reported_yahoo_fund_performance",
           "asof": null,
-          "retrieved": "2026-12-02"
+          "retrieved": "2026-12-09"
         },
         "5Y": {
           "source": "Yahoo Finance fundPerformance.loadAdjustedReturns.fiveYear",
           "method": "reported_yahoo_fund_performance",
           "asof": null,
-          "retrieved": "2026-12-02"
+          "retrieved": "2026-12-09"
         },
         "YTD": {
           "source": "Yahoo Finance fundPerformance.performanceOverview.ytdReturnPct",
           "method": "reported_yahoo_fund_performance",
-          "asof": "2026-11-27",
-          "retrieved": "2026-12-02"
+          "asof": "2026-12-04",
+          "retrieved": "2026-12-09"
         }
       },
       "annual_total_returns": {
@@ -96,10 +96,10 @@
       "name": "iShares iBonds Dec 2029 Term Corporate ETF",
       "type": "bond_etf",
       "returns": {
-        "3Y": 5.21,
-        "5Y": 1.32,
-        "YTD": 1.12,
-        "1Y": 1.42
+        "3Y": 4.87,
+        "5Y": 1.25,
+        "YTD": 1.04,
+        "1Y": 1.5
       },
       "yield": {
         "value": 5.34,
@@ -108,32 +108,32 @@
         "source": "iShares / BlackRock IBDU fund information",
         "source_url": "https://www.ishares.com/us/products/310035/ishares-ibonds-dec-2029-term-corporate-etf"
       },
-      "asof": "2026-11-30",
+      "asof": "2026-12-07",
       "source": "Yahoo Finance fund performance; see return_details per period",
       "return_details": {
         "3Y": {
           "source": "Yahoo Finance fundPerformance.performanceOverview.threeYearTotalReturn",
           "method": "reported_yahoo_fund_performance",
-          "asof": "2026-11-30",
-          "retrieved": "2026-12-02"
+          "asof": "2026-12-07",
+          "retrieved": "2026-12-09"
         },
         "5Y": {
           "source": "Yahoo Finance fundPerformance.performanceOverview.fiveYrAvgReturnPct",
           "method": "reported_yahoo_fund_performance",
-          "asof": "2026-11-30",
-          "retrieved": "2026-12-02"
+          "asof": "2026-12-07",
+          "retrieved": "2026-12-09"
         },
         "YTD": {
           "source": "Yahoo Finance fundPerformance.performanceOverview.ytdReturnPct",
           "method": "reported_yahoo_fund_performance",
-          "asof": "2026-11-30",
-          "retrieved": "2026-12-02"
+          "asof": "2026-12-07",
+          "retrieved": "2026-12-09"
         },
         "1Y": {
           "source": "Yahoo Finance fundPerformance.performanceOverview.oneYearTotalReturn",
           "method": "reported_yahoo_fund_performance",
-          "asof": "2026-11-30",
-          "retrieved": "2026-12-02"
+          "asof": "2026-12-07",
+          "retrieved": "2026-12-09"
         }
       },
       "annual_total_returns": {
@@ -160,38 +160,38 @@
       "name": "Fidelity Conservative Income Bond Fund",
       "type": "bond_mutual_fund",
       "returns": {
-        "1Y": 3.78,
-        "3Y": 4.74,
-        "5Y": 3.99,
-        "YTD": 3.29
+        "1Y": 3.64,
+        "3Y": 4.63,
+        "5Y": 4.03,
+        "YTD": 3.36
       },
       "yield": null,
-      "asof": "2026-11-27",
+      "asof": "2026-12-04",
       "source": "Yahoo Finance fund performance; see return_details per period",
       "return_details": {
         "1Y": {
           "source": "Yahoo Finance fundPerformance.loadAdjustedReturns.oneYear",
           "method": "reported_yahoo_fund_performance",
           "asof": null,
-          "retrieved": "2026-12-02"
+          "retrieved": "2026-12-09"
         },
         "3Y": {
           "source": "Yahoo Finance fundPerformance.loadAdjustedReturns.threeYear",
           "method": "reported_yahoo_fund_performance",
           "asof": null,
-          "retrieved": "2026-12-02"
+          "retrieved": "2026-12-09"
         },
         "5Y": {
           "source": "Yahoo Finance fundPerformance.loadAdjustedReturns.fiveYear",
           "method": "reported_yahoo_fund_performance",
           "asof": null,
-          "retrieved": "2026-12-02"
+          "retrieved": "2026-12-09"
         },
         "YTD": {
           "source": "Yahoo Finance fundPerformance.performanceOverview.ytdReturnPct",
           "method": "reported_yahoo_fund_performance",
-          "asof": "2026-11-27",
-          "retrieved": "2026-12-02"
+          "asof": "2026-12-04",
+          "retrieved": "2026-12-09"
         }
       },
       "annual_total_returns": {
@@ -217,38 +217,38 @@
       "name": "Fidelity 500 Index Fund",
       "type": "index_mutual_fund",
       "returns": {
-        "1Y": 12.09,
-        "3Y": 23.38,
-        "5Y": 12.05,
-        "YTD": 7.69
+        "1Y": 8.46,
+        "3Y": 18.63,
+        "5Y": 11.52,
+        "YTD": 7.74
       },
       "yield": null,
-      "asof": "2026-11-27",
+      "asof": "2026-12-04",
       "source": "Yahoo Finance fund performance; see return_details per period",
       "return_details": {
         "1Y": {
           "source": "Yahoo Finance fundPerformance.loadAdjustedReturns.oneYear",
           "method": "reported_yahoo_fund_performance",
           "asof": null,
-          "retrieved": "2026-12-02"
+          "retrieved": "2026-12-09"
         },
         "3Y": {
           "source": "Yahoo Finance fundPerformance.loadAdjustedReturns.threeYear",
           "method": "reported_yahoo_fund_performance",
           "asof": null,
-          "retrieved": "2026-12-02"
+          "retrieved": "2026-12-09"
         },
         "5Y": {
           "source": "Yahoo Finance fundPerformance.loadAdjustedReturns.fiveYear",
           "method": "reported_yahoo_fund_performance",
           "asof": null,
-          "retrieved": "2026-12-02"
+          "retrieved": "2026-12-09"
         },
         "YTD": {
           "source": "Yahoo Finance fundPerformance.performanceOverview.ytdReturnPct",
           "method": "reported_yahoo_fund_performance",
-          "asof": "2026-11-27",
-          "retrieved": "2026-12-02"
+          "asof": "2026-12-04",
+          "retrieved": "2026-12-09"
         }
       },
       "annual_total_returns": {
@@ -531,7 +531,7 @@
       "source": "Mixed historical sources; see return_details by period"
     }
   ],
-  "yahoo_checked": "2026-12-02",
-  "yahoo_performance_checked": "2026-12-02",
+  "yahoo_checked": "2026-12-09",
+  "yahoo_performance_checked": "2026-12-09",
   "refresh_cursor": 6
 }
