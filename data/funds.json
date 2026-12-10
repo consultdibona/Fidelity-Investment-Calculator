@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "source": "Fund catalog with Yahoo historical performance and issuer-reported yields; each metric has its own as-of date",
   "funds": [
     {
@@ -304,28 +304,28 @@
       "name": "Fidelity Short-Term Treasury Bond Index Fund",
       "type": "bond_mutual_fund",
       "returns": {
-        "1Y": 0.84,
-        "3Y": 3.99,
-        "5Y": 1.55
+        "1Y": 1.1,
+        "3Y": 3.7,
+        "5Y": 1.61
       },
       "yield": null,
-      "asof": "2026-11-27",
+      "asof": "2026-12-08",
       "source": "Mixed historical sources; see return_details by period",
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-27"
+          "asof": "2026-12-08"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-27"
+          "asof": "2026-12-08"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-11-27"
+          "asof": "2026-12-08"
         }
       }
     },
@@ -334,28 +334,28 @@
       "name": "Fidelity Short-Term Bond Fund",
       "type": "bond_mutual_fund",
       "returns": {
-        "1Y": 1.57,
-        "3Y": 3.92,
-        "5Y": 2.36
+        "1Y": 1.68,
+        "3Y": 4.0,
+        "5Y": 2.41
       },
       "yield": null,
-      "asof": "2026-12-01",
+      "asof": "2026-12-08",
       "source": "Mixed historical sources; see return_details by period",
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-01"
+          "asof": "2026-12-08"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-01"
+          "asof": "2026-12-08"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-01"
+          "asof": "2026-12-08"
         }
       }
     },
@@ -364,28 +364,28 @@
       "name": "iShares iBonds Dec 2029 Term Treasury ETF",
       "type": "treasury_etf",
       "returns": {
-        "1Y": 0.31,
-        "3Y": 3.62,
-        "5Y": -0.19
+        "1Y": 0.9,
+        "3Y": 3.82,
+        "5Y": 0.01
       },
       "yield": null,
-      "asof": "2026-12-01",
+      "asof": "2026-12-09",
       "source": "Mixed historical sources; see return_details by period",
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-01"
+          "asof": "2026-12-09"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-01"
+          "asof": "2026-12-09"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-01"
+          "asof": "2026-12-09"
         }
       }
     },
@@ -533,5 +533,5 @@
   ],
   "yahoo_checked": "2026-12-09",
   "yahoo_performance_checked": "2026-12-09",
-  "refresh_cursor": 6
+  "refresh_cursor": 9
 }
