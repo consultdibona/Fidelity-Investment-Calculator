@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "source": "Fund catalog with Yahoo historical performance and issuer-reported yields; each metric has its own as-of date",
   "funds": [
     {
@@ -461,29 +461,29 @@
       "name": "Vanguard Total World Stock ETF",
       "type": "equity_etf",
       "returns": {
-        "1Y": 9.57,
-        "3Y": 17.44,
-        "5Y": 10.16
+        "1Y": 5.2,
+        "3Y": 15.79,
+        "5Y": 8.54
       },
       "yield": null,
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-02"
+          "asof": "2026-12-11"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-02"
+          "asof": "2026-12-11"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-02"
+          "asof": "2026-12-11"
         }
       },
-      "asof": "2026-12-02",
+      "asof": "2026-12-11",
       "source": "Mixed historical sources; see return_details by period"
     },
     {
@@ -533,5 +533,5 @@
   ],
   "yahoo_checked": "2026-12-09",
   "yahoo_performance_checked": "2026-12-09",
-  "refresh_cursor": 12
+  "refresh_cursor": 15
 }
