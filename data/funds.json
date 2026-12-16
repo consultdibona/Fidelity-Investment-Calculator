@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "Fund catalog with Yahoo historical performance and issuer-reported yields; each metric has its own as-of date",
   "funds": [
     {
@@ -275,27 +275,27 @@
       "type": "treasury_etf",
       "returns": {
         "1Y": 3.71,
-        "3Y": 4.44,
-        "5Y": 3.94
+        "3Y": 4.43,
+        "5Y": 3.95
       },
       "yield": null,
-      "asof": "2026-12-08",
+      "asof": "2026-12-16",
       "source": "Mixed historical sources; see return_details by period",
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-08"
+          "asof": "2026-12-16"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-08"
+          "asof": "2026-12-16"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-08"
+          "asof": "2026-12-16"
         }
       }
     },
@@ -304,28 +304,28 @@
       "name": "Fidelity Short-Term Treasury Bond Index Fund",
       "type": "bond_mutual_fund",
       "returns": {
-        "1Y": 1.1,
-        "3Y": 3.7,
-        "5Y": 1.61
+        "1Y": 1.5,
+        "3Y": 3.56,
+        "5Y": 1.67
       },
       "yield": null,
-      "asof": "2026-12-08",
+      "asof": "2026-12-15",
       "source": "Mixed historical sources; see return_details by period",
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-08"
+          "asof": "2026-12-15"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-08"
+          "asof": "2026-12-15"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-08"
+          "asof": "2026-12-15"
         }
       }
     },
@@ -334,28 +334,28 @@
       "name": "Fidelity Short-Term Bond Fund",
       "type": "bond_mutual_fund",
       "returns": {
-        "1Y": 1.68,
-        "3Y": 4.0,
-        "5Y": 2.41
+        "1Y": 1.93,
+        "3Y": 3.88,
+        "5Y": 2.43
       },
       "yield": null,
-      "asof": "2026-12-08",
+      "asof": "2026-12-15",
       "source": "Mixed historical sources; see return_details by period",
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-08"
+          "asof": "2026-12-15"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-08"
+          "asof": "2026-12-15"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-08"
+          "asof": "2026-12-15"
         }
       }
     },
@@ -533,5 +533,5 @@
   ],
   "yahoo_checked": "2026-12-16",
   "yahoo_performance_checked": "2026-12-09",
-  "refresh_cursor": 5
+  "refresh_cursor": 8
 }
