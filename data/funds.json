@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "source": "Fund catalog with Yahoo historical performance and issuer-reported yields; each metric has its own as-of date",
   "funds": [
     {
@@ -431,29 +431,29 @@
       "name": "Vanguard Total Bond Market ETF",
       "type": "bond_etf",
       "returns": {
-        "1Y": 0.26,
-        "3Y": 3.64,
-        "5Y": -0.11
+        "1Y": -0.37,
+        "3Y": 2.8,
+        "5Y": -0.23
       },
       "yield": null,
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-10"
+          "asof": "2026-12-17"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-10"
+          "asof": "2026-12-17"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-10"
+          "asof": "2026-12-17"
         }
       },
-      "asof": "2026-12-10",
+      "asof": "2026-12-17",
       "source": "Mixed historical sources; see return_details by period"
     },
     {
@@ -461,29 +461,29 @@
       "name": "Vanguard Total World Stock ETF",
       "type": "equity_etf",
       "returns": {
-        "1Y": 5.2,
-        "3Y": 15.79,
-        "5Y": 8.54
+        "1Y": 6.31,
+        "3Y": 15.38,
+        "5Y": 9.24
       },
       "yield": null,
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-11"
+          "asof": "2026-12-17"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-11"
+          "asof": "2026-12-17"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-11"
+          "asof": "2026-12-17"
         }
       },
-      "asof": "2026-12-11",
+      "asof": "2026-12-17",
       "source": "Mixed historical sources; see return_details by period"
     },
     {
@@ -533,5 +533,5 @@
   ],
   "yahoo_checked": "2026-12-16",
   "yahoo_performance_checked": "2026-12-09",
-  "refresh_cursor": 11
+  "refresh_cursor": 14
 }
