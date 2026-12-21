@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "source": "Fund catalog with Yahoo historical performance and issuer-reported yields; each metric has its own as-of date",
   "funds": [
     {
@@ -505,33 +505,33 @@
       "name": "Fidelity Freedom Index 2030 Fund Investor Class",
       "type": "target_date_mutual_fund",
       "returns": {
-        "1Y": 2.87,
-        "3Y": 9.54,
-        "5Y": 4.86
+        "1Y": 4.14,
+        "3Y": 10.04,
+        "5Y": 5.16
       },
       "yield": null,
       "return_details": {
         "1Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-14"
+          "asof": "2026-12-18"
         },
         "3Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-14"
+          "asof": "2026-12-18"
         },
         "5Y": {
           "source": "Alpha Vantage weekly adjusted close (calculated)",
           "method": "adjusted_close_ratio",
-          "asof": "2026-12-14"
+          "asof": "2026-12-18"
         }
       },
-      "asof": "2026-12-14",
+      "asof": "2026-12-18",
       "source": "Mixed historical sources; see return_details by period"
     }
   ],
   "yahoo_checked": "2026-12-16",
   "yahoo_performance_checked": "2026-12-09",
-  "refresh_cursor": 14
+  "refresh_cursor": 1
 }
